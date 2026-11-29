@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 461,
+  "city": 462,
   "country": 190,
-  "language": 210,
+  "language": 211,
   "region": 42,
-  "subdivision": 350
+  "subdivision": 351
  },
  "excluded": [
   "category:xxx"
@@ -517,6 +517,12 @@
    "name": "Itapetininga",
    "code": "briig",
    "url": "https://iptv-org.github.io/iptv/cities/briig.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Ipatinga",
+   "code": "bripn",
+   "url": "https://iptv-org.github.io/iptv/cities/bripn.m3u"
   },
   {
    "type": "city",
@@ -4156,6 +4162,12 @@
   },
   {
    "type": "language",
+   "name": "Afghan Sign Language",
+   "code": "afg",
+   "url": "https://iptv-org.github.io/iptv/languages/afg.m3u"
+  },
+  {
+   "type": "language",
    "name": "Afrikaans",
    "code": "afr",
    "url": "https://iptv-org.github.io/iptv/languages/afr.m3u"
@@ -6331,6 +6343,12 @@
    "name": "Aragón",
    "code": "es-ar",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ar.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Asturias",
+   "code": "es-as",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-as.m3u"
   },
   {
    "type": "subdivision",
