@@ -4,7 +4,7 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 462,
+  "city": 460,
   "country": 190,
   "language": 211,
   "region": 42,
@@ -1096,12 +1096,6 @@
   },
   {
    "type": "city",
-   "name": "Árta",
-   "code": "grart",
-   "url": "https://iptv-org.github.io/iptv/cities/grart.m3u"
-  },
-  {
-   "type": "city",
    "name": "Athens",
    "code": "grath",
    "url": "https://iptv-org.github.io/iptv/cities/grath.m3u"
@@ -1291,12 +1285,6 @@
    "name": "Alangulam",
    "code": "inagu",
    "url": "https://iptv-org.github.io/iptv/cities/inagu.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Kozhikode",
-   "code": "inccj",
-   "url": "https://iptv-org.github.io/iptv/cities/inccj.m3u"
   },
   {
    "type": "city",
