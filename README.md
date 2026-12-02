@@ -31,16 +31,16 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-02 17:04 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-02 17:52 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
-• **in_progress** · last run [#160](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/46926642837) at 2026-12-02 16:33 UTC
+✅ **success** · last run [#160](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/46926642837) at 2026-12-02 16:33 UTC
 
 | Metric | Value |
 |---|---|
 | Channels | 157,596 |
-| Programmes | 2,512,879 |
+| Programmes | 2,476,249 |
 | Countries | 260 |
 
 ### 🗂 Source registry — `Refresh browse registry`
@@ -61,15 +61,15 @@ _Auto-updated after each workflow run — regenerated 2026-12-02 17:04 UTC._
 
 ### 📶 Availability — `Publish channel availability`
 
-• **in_progress** · last run [#150](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/46931288301) at 2026-12-02 17:04 UTC
+✅ **success** · last run [#150](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/46931288301) at 2026-12-02 17:04 UTC
 
 | Metric | Value |
 |---|---|
-| Catalog probed | 11,590 |
-| ✅ Available (reachable) | 7,009 |
-| ❌ Dead | 1,052 |
-| ⚠️ Unreachable / couldn't reach | 3,529 |
-| Snapshot | 2026-12-01 10:00 UTC · us probe |
+| Catalog probed | 11,441 |
+| ✅ Available (reachable) | 6,932 |
+| ❌ Dead | 946 |
+| ⚠️ Unreachable / couldn't reach | 3,563 |
+| Snapshot | 2026-12-02 17:08 UTC · us probe |
 
 ### 🧪 Compare sources vs index — `(manual experiment)`
 
