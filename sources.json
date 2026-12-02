@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 460,
+  "city": 459,
   "country": 190,
   "language": 211,
   "region": 42,
-  "subdivision": 351
+  "subdivision": 346
  },
  "excluded": [
   "category:xxx"
@@ -298,6 +298,12 @@
   },
   {
    "type": "city",
+   "name": "Pinamar",
+   "code": "arqpq",
+   "url": "https://iptv-org.github.io/iptv/cities/arqpq.m3u"
+  },
+  {
+   "type": "city",
    "name": "Río Cuarto",
    "code": "arrcu",
    "url": "https://iptv-org.github.io/iptv/cities/arrcu.m3u"
@@ -553,12 +559,6 @@
    "name": "Nova Friburgo",
    "code": "brnfu",
    "url": "https://iptv-org.github.io/iptv/cities/brnfu.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Osasco",
-   "code": "brosa",
-   "url": "https://iptv-org.github.io/iptv/cities/brosa.m3u"
   },
   {
    "type": "city",
@@ -2671,12 +2671,6 @@
    "name": "San Antonio",
    "code": "ussat",
    "url": "https://iptv-org.github.io/iptv/cities/ussat.m3u"
-  },
-  {
-   "type": "city",
-   "name": "South Bend",
-   "code": "ussbn",
-   "url": "https://iptv-org.github.io/iptv/cities/ussbn.m3u"
   },
   {
    "type": "city",
@@ -7126,12 +7120,6 @@
   },
   {
    "type": "subdivision",
-   "name": "Adygeya, Respublika",
-   "code": "ru-ad",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-ad.m3u"
-  },
-  {
-   "type": "subdivision",
    "name": "Altay, Respublika",
    "code": "ru-al",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-al.m3u"
@@ -7141,12 +7129,6 @@
    "name": "Altayskiy kray",
    "code": "ru-alt",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-alt.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Arkhangel'skaya oblast'",
-   "code": "ru-ark",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-ark.m3u"
   },
   {
    "type": "subdivision",
@@ -7198,12 +7180,6 @@
   },
   {
    "type": "subdivision",
-   "name": "Kabardino-Balkarskaya Respublika",
-   "code": "ru-kb",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kb.m3u"
-  },
-  {
-   "type": "subdivision",
    "name": "Karachayevo-Cherkesskaya Respublika",
    "code": "ru-kc",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kc.m3u"
@@ -7219,12 +7195,6 @@
    "name": "Kemerovskaya oblast'",
    "code": "ru-kem",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kem.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Kaliningradskaya oblast'",
-   "code": "ru-kgd",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kgd.m3u"
   },
   {
    "type": "subdivision",
@@ -7543,12 +7513,6 @@
    "name": "Illinois",
    "code": "us-il",
    "url": "https://iptv-org.github.io/iptv/subdivisions/us-il.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Indiana",
-   "code": "us-in",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/us-in.m3u"
   },
   {
    "type": "subdivision",
