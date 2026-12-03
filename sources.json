@@ -6,7 +6,7 @@
   "category": 31,
   "city": 459,
   "country": 190,
-  "language": 211,
+  "language": 210,
   "region": 42,
   "subdivision": 346
  },
@@ -4753,12 +4753,6 @@
    "name": "Lao",
    "code": "lao",
    "url": "https://iptv-org.github.io/iptv/languages/lao.m3u"
-  },
-  {
-   "type": "language",
-   "name": "Latin",
-   "code": "lat",
-   "url": "https://iptv-org.github.io/iptv/languages/lat.m3u"
   },
   {
    "type": "language",
