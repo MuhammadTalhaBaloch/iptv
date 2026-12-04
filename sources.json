@@ -5,10 +5,10 @@
   "index": 4,
   "category": 31,
   "city": 459,
-  "country": 190,
-  "language": 210,
+  "country": 191,
+  "language": 212,
   "region": 42,
-  "subdivision": 346
+  "subdivision": 351
  },
  "excluded": [
   "category:xxx"
@@ -3694,6 +3694,12 @@
   },
   {
    "type": "country",
+   "name": "Malawi",
+   "code": "mw",
+   "url": "https://iptv-org.github.io/iptv/countries/mw.m3u"
+  },
+  {
+   "type": "country",
    "name": "Mexico",
    "code": "mx",
    "url": "https://iptv-org.github.io/iptv/countries/mx.m3u"
@@ -4756,6 +4762,12 @@
   },
   {
    "type": "language",
+   "name": "Latin",
+   "code": "lat",
+   "url": "https://iptv-org.github.io/iptv/languages/lat.m3u"
+  },
+  {
+   "type": "language",
    "name": "Latvian",
    "code": "lav",
    "url": "https://iptv-org.github.io/iptv/languages/lav.m3u"
@@ -4927,6 +4939,12 @@
    "name": "Norwegian",
    "code": "nor",
    "url": "https://iptv-org.github.io/iptv/languages/nor.m3u"
+  },
+  {
+   "type": "language",
+   "name": "Chewa",
+   "code": "nya",
+   "url": "https://iptv-org.github.io/iptv/languages/nya.m3u"
   },
   {
    "type": "language",
@@ -7114,6 +7132,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Adygeya, Respublika",
+   "code": "ru-ad",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-ad.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Altay, Respublika",
    "code": "ru-al",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-al.m3u"
@@ -7123,6 +7147,12 @@
    "name": "Altayskiy kray",
    "code": "ru-alt",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-alt.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Arkhangel'skaya oblast'",
+   "code": "ru-ark",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-ark.m3u"
   },
   {
    "type": "subdivision",
@@ -7174,6 +7204,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Kabardino-Balkarskaya Respublika",
+   "code": "ru-kb",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kb.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Karachayevo-Cherkesskaya Respublika",
    "code": "ru-kc",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kc.m3u"
@@ -7189,6 +7225,12 @@
    "name": "Kemerovskaya oblast'",
    "code": "ru-kem",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kem.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Kaliningradskaya oblast'",
+   "code": "ru-kgd",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kgd.m3u"
   },
   {
    "type": "subdivision",
@@ -7399,6 +7441,12 @@
    "name": "Yevreyskaya avtonomnaya oblast'",
    "code": "ru-yev",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-yev.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Santa Ana",
+   "code": "sv-sa",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/sv-sa.m3u"
   },
   {
    "type": "subdivision",
