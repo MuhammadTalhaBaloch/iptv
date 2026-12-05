@@ -31,21 +31,21 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-04 11:16 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-05 02:54 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
-✅ **success** · last run [#162](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47316522306) at 2026-12-04 10:30 UTC
+• **in_progress** · last run [#163](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47469374865) at 2026-12-05 02:45 UTC
 
 | Metric | Value |
 |---|---|
 | Channels | 157,596 |
-| Programmes | 2,398,898 |
+| Programmes | 2,464,458 |
 | Countries | 260 |
 
 ### 🗂 Source registry — `Refresh browse registry`
 
-✅ **success** · last run [#153](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47317933037) at 2026-12-04 10:39 UTC
+✅ **success** · last run [#154](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47470224367) at 2026-12-05 02:54 UTC
 
 | Metric | Value |
 |---|---|
@@ -61,7 +61,7 @@ _Auto-updated after each workflow run — regenerated 2026-12-04 11:16 UTC._
 
 ### 📶 Availability — `Publish channel availability`
 
-✅ **success** · last run [#152](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47317974069) at 2026-12-04 10:39 UTC
+• **in_progress** · last run [#153](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47470243370) at 2026-12-05 02:54 UTC
 
 | Metric | Value |
 |---|---|
