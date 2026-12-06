@@ -31,16 +31,16 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-06 02:25 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-06 02:52 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
-• **in_progress** · last run [#164](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47596161309) at 2026-12-06 02:02 UTC
+✅ **success** · last run [#164](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/47596161309) at 2026-12-06 02:02 UTC
 
 | Metric | Value |
 |---|---|
 | Channels | 157,597 |
-| Programmes | 2,423,021 |
+| Programmes | 2,352,953 |
 | Countries | 260 |
 
 ### 🗂 Source registry — `Refresh browse registry`
