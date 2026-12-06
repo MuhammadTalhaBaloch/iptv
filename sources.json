@@ -8,7 +8,7 @@
   "country": 191,
   "language": 212,
   "region": 42,
-  "subdivision": 351
+  "subdivision": 352
  },
  "excluded": [
   "category:xxx"
@@ -6409,6 +6409,12 @@
    "name": "Granada",
    "code": "es-gr",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-gr.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Huelva",
+   "code": "es-h",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-h.m3u"
   },
   {
    "type": "subdivision",
