@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 459,
+  "city": 477,
   "country": 191,
   "language": 212,
   "region": 42,
-  "subdivision": 352
+  "subdivision": 354
  },
  "excluded": [
   "category:xxx"
@@ -976,6 +976,12 @@
   },
   {
    "type": "city",
+   "name": "Arafo",
+   "code": "esarf",
+   "url": "https://iptv-org.github.io/iptv/cities/esarf.m3u"
+  },
+  {
+   "type": "city",
    "name": "Alzira",
    "code": "esazj",
    "url": "https://iptv-org.github.io/iptv/cities/esazj.m3u"
@@ -1000,9 +1006,27 @@
   },
   {
    "type": "city",
+   "name": "Buenavista del Norte",
+   "code": "esbvn",
+   "url": "https://iptv-org.github.io/iptv/cities/esbvn.m3u"
+  },
+  {
+   "type": "city",
    "name": "Cardedeu",
    "code": "escdd",
    "url": "https://iptv-org.github.io/iptv/cities/escdd.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Candelaria",
+   "code": "escei",
+   "url": "https://iptv-org.github.io/iptv/cities/escei.m3u"
+  },
+  {
+   "type": "city",
+   "name": "La Matanza de Acentejo",
+   "code": "esdmj",
+   "url": "https://iptv-org.github.io/iptv/cities/esdmj.m3u"
   },
   {
    "type": "city",
@@ -1012,15 +1036,39 @@
   },
   {
    "type": "city",
+   "name": "La Guancha",
+   "code": "esgch",
+   "url": "https://iptv-org.github.io/iptv/cities/esgch.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Garachico",
+   "code": "esgrc",
+   "url": "https://iptv-org.github.io/iptv/cities/esgrc.m3u"
+  },
+  {
+   "type": "city",
    "name": "Granada",
    "code": "esgrx",
    "url": "https://iptv-org.github.io/iptv/cities/esgrx.m3u"
   },
   {
    "type": "city",
+   "name": "Icod de los Vinos",
+   "code": "esidl",
+   "url": "https://iptv-org.github.io/iptv/cities/esidl.m3u"
+  },
+  {
+   "type": "city",
    "name": "Jaén",
    "code": "esjae",
    "url": "https://iptv-org.github.io/iptv/cities/esjae.m3u"
+  },
+  {
+   "type": "city",
+   "name": "La Victoria de Acentejo",
+   "code": "esl99",
+   "url": "https://iptv-org.github.io/iptv/cities/esl99.m3u"
   },
   {
    "type": "city",
@@ -1039,6 +1087,12 @@
    "name": "Las Palmas",
    "code": "eslpg",
    "url": "https://iptv-org.github.io/iptv/cities/eslpg.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Los Silos",
+   "code": "eslsi",
+   "url": "https://iptv-org.github.io/iptv/cities/eslsi.m3u"
   },
   {
    "type": "city",
@@ -1066,15 +1120,45 @@
   },
   {
    "type": "city",
+   "name": "Puerto de la Cruz",
+   "code": "esruz",
+   "url": "https://iptv-org.github.io/iptv/cities/esruz.m3u"
+  },
+  {
+   "type": "city",
    "name": "Sabadell",
    "code": "essbp",
    "url": "https://iptv-org.github.io/iptv/cities/essbp.m3u"
   },
   {
    "type": "city",
+   "name": "Tegueste",
+   "code": "essc4",
+   "url": "https://iptv-org.github.io/iptv/cities/essc4.m3u"
+  },
+  {
+   "type": "city",
    "name": "Santiago de Compostela",
    "code": "esscq",
    "url": "https://iptv-org.github.io/iptv/cities/esscq.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Santa Cruz de Tenerife",
+   "code": "essct",
+   "url": "https://iptv-org.github.io/iptv/cities/essct.m3u"
+  },
+  {
+   "type": "city",
+   "name": "San Cristóbal de La Laguna",
+   "code": "esscx",
+   "url": "https://iptv-org.github.io/iptv/cities/esscx.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Santa Úrsula",
+   "code": "essur",
+   "url": "https://iptv-org.github.io/iptv/cities/essur.m3u"
   },
   {
    "type": "city",
@@ -1087,6 +1171,30 @@
    "name": "Vic",
    "code": "esvic",
    "url": "https://iptv-org.github.io/iptv/cities/esvic.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Güimar",
+   "code": "eszfp",
+   "url": "https://iptv-org.github.io/iptv/cities/eszfp.m3u"
+  },
+  {
+   "type": "city",
+   "name": "La Orotava",
+   "code": "eszhl",
+   "url": "https://iptv-org.github.io/iptv/cities/eszhl.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Ordizia",
+   "code": "esziu",
+   "url": "https://iptv-org.github.io/iptv/cities/esziu.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Tacoronte",
+   "code": "eszmg",
+   "url": "https://iptv-org.github.io/iptv/cities/eszmg.m3u"
   },
   {
    "type": "city",
@@ -5080,6 +5188,12 @@
   },
   {
    "type": "language",
+   "name": "Serrano",
+   "code": "ser",
+   "url": "https://iptv-org.github.io/iptv/languages/ser.m3u"
+  },
+  {
+   "type": "language",
    "name": "South African Sign Language",
    "code": "sfs",
    "url": "https://iptv-org.github.io/iptv/languages/sfs.m3u"
@@ -5191,12 +5305,6 @@
    "name": "Maya Samo",
    "code": "sym",
    "url": "https://iptv-org.github.io/iptv/languages/sym.m3u"
-  },
-  {
-   "type": "language",
-   "name": "Tahitian",
-   "code": "tah",
-   "url": "https://iptv-org.github.io/iptv/languages/tah.m3u"
   },
   {
    "type": "language",
@@ -6400,6 +6508,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Las Palmas",
+   "code": "es-gc",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-gc.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Girona",
    "code": "es-gi",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-gi.m3u"
@@ -6469,6 +6583,12 @@
    "name": "La Rioja",
    "code": "es-ri",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ri.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Gipuzkoa",
+   "code": "es-ss",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-ss.m3u"
   },
   {
    "type": "subdivision",
