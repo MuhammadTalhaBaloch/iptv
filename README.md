@@ -31,37 +31,37 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-09 05:54 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-10 09:37 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
-✅ **success** · last run [#167](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/48235042512) at 2026-12-09 05:18 UTC
+• **in_progress** · last run [#168](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/48511927688) at 2026-12-10 09:11 UTC
 
 | Metric | Value |
 |---|---|
 | Channels | 157,597 |
-| Programmes | 2,624,063 |
+| Programmes | 2,533,988 |
 | Countries | 260 |
 
 ### 🗂 Source registry — `Refresh browse registry`
 
-✅ **success** · last run [#158](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/48238466998) at 2026-12-09 05:45 UTC
+✅ **success** · last run [#159](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/48516461466) at 2026-12-10 09:37 UTC
 
 | Metric | Value |
 |---|---|
-| Total browse groups | 1,310 |
+| Total browse groups | 1,307 |
 | Category | 31 |
 | Country | 191 |
 | Language | 209 |
 | Region | 42 |
-| Subdivision | 355 |
-| City | 478 |
+| Subdivision | 353 |
+| City | 477 |
 | Index | 4 |
 | Country→region map | 250 countries |
 
 ### 📶 Availability — `Publish channel availability`
 
-✅ **success** · last run [#157](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/48238493816) at 2026-12-09 05:45 UTC
+• **in_progress** · last run [#158](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/48516494865) at 2026-12-10 09:37 UTC
 
 | Metric | Value |
 |---|---|
