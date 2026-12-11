@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 477,
+  "city": 478,
   "country": 191,
   "language": 209,
   "region": 42,
-  "subdivision": 353
+  "subdivision": 355
  },
  "excluded": [
   "category:xxx"
@@ -835,6 +835,12 @@
    "name": "San Andrés",
    "code": "cosac",
    "url": "https://iptv-org.github.io/iptv/cities/cosac.m3u"
+  },
+  {
+   "type": "city",
+   "name": "San Jacinto",
+   "code": "cosjc",
+   "url": "https://iptv-org.github.io/iptv/cities/cosjc.m3u"
   },
   {
    "type": "city",
@@ -6172,6 +6178,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Bolivar",
+   "code": "co-bol",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/co-bol.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Caldas",
    "code": "co-cal",
    "url": "https://iptv-org.github.io/iptv/subdivisions/co-cal.m3u"
@@ -6553,6 +6565,12 @@
    "name": "Madrid",
    "code": "es-md",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-md.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Navarra",
+   "code": "es-nc",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-nc.m3u"
   },
   {
    "type": "subdivision",
