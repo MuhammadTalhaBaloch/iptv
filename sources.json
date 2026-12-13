@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 499,
+  "city": 502,
   "country": 191,
   "language": 209,
   "region": 42,
-  "subdivision": 377
+  "subdivision": 380
  },
  "excluded": [
   "category:xxx"
@@ -1030,6 +1030,12 @@
   },
   {
    "type": "city",
+   "name": "La Maná",
+   "code": "eclam",
+   "url": "https://iptv-org.github.io/iptv/cities/eclam.m3u"
+  },
+  {
+   "type": "city",
    "name": "Latacunga",
    "code": "eclat",
    "url": "https://iptv-org.github.io/iptv/cities/eclat.m3u"
@@ -1132,6 +1138,12 @@
   },
   {
    "type": "city",
+   "name": "Barbastro",
+   "code": "esbrb",
+   "url": "https://iptv-org.github.io/iptv/cities/esbrb.m3u"
+  },
+  {
+   "type": "city",
    "name": "Buenavista del Norte",
    "code": "esbvn",
    "url": "https://iptv-org.github.io/iptv/cities/esbvn.m3u"
@@ -1207,6 +1219,12 @@
    "name": "La Victoria de Acentejo",
    "code": "esl99",
    "url": "https://iptv-org.github.io/iptv/cities/esl99.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Logroño",
+   "code": "eslgr",
+   "url": "https://iptv-org.github.io/iptv/cities/eslgr.m3u"
   },
   {
    "type": "city",
@@ -6682,6 +6700,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Aragón",
+   "code": "es-ar",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-ar.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Asturias",
    "code": "es-as",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-as.m3u"
@@ -6784,6 +6808,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Huesca",
+   "code": "es-hu",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-hu.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Illes Balears",
    "code": "es-ib",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ib.m3u"
@@ -6835,6 +6865,12 @@
    "name": "País Vasco",
    "code": "es-pv",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-pv.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "La Rioja",
+   "code": "es-ri",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-ri.m3u"
   },
   {
    "type": "subdivision",
