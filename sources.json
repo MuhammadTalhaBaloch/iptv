@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 502,
+  "city": 507,
   "country": 191,
   "language": 209,
   "region": 42,
-  "subdivision": 380
+  "subdivision": 385
  },
  "excluded": [
   "category:xxx"
@@ -1096,9 +1096,27 @@
   },
   {
    "type": "city",
+   "name": "Aranda de Duero",
+   "code": "esadd",
+   "url": "https://iptv-org.github.io/iptv/cities/esadd.m3u"
+  },
+  {
+   "type": "city",
    "name": "Málaga",
    "code": "esagp",
    "url": "https://iptv-org.github.io/iptv/cities/esagp.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Alhaurín de la Torre",
+   "code": "esahi",
+   "url": "https://iptv-org.github.io/iptv/cities/esahi.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Andújar",
+   "code": "esajr",
+   "url": "https://iptv-org.github.io/iptv/cities/esajr.m3u"
   },
   {
    "type": "city",
@@ -1222,12 +1240,6 @@
   },
   {
    "type": "city",
-   "name": "Logroño",
-   "code": "eslgr",
-   "url": "https://iptv-org.github.io/iptv/cities/eslgr.m3u"
-  },
-  {
-   "type": "city",
    "name": "Lleida",
    "code": "eslle",
    "url": "https://iptv-org.github.io/iptv/cities/eslle.m3u"
@@ -1288,6 +1300,12 @@
   },
   {
    "type": "city",
+   "name": "Sanlúcar de Barrameda",
+   "code": "essba",
+   "url": "https://iptv-org.github.io/iptv/cities/essba.m3u"
+  },
+  {
+   "type": "city",
    "name": "Sabadell",
    "code": "essbp",
    "url": "https://iptv-org.github.io/iptv/cities/essbp.m3u"
@@ -1318,6 +1336,12 @@
   },
   {
    "type": "city",
+   "name": "Tolosa",
+   "code": "estoa",
+   "url": "https://iptv-org.github.io/iptv/cities/estoa.m3u"
+  },
+  {
+   "type": "city",
    "name": "Úbeda",
    "code": "esubd",
    "url": "https://iptv-org.github.io/iptv/cities/esubd.m3u"
@@ -1327,6 +1351,12 @@
    "name": "Vic",
    "code": "esvic",
    "url": "https://iptv-org.github.io/iptv/cities/esvic.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Yecla",
+   "code": "esyec",
+   "url": "https://iptv-org.github.io/iptv/cities/esyec.m3u"
   },
   {
    "type": "city",
@@ -6724,6 +6754,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Burgos",
+   "code": "es-bu",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-bu.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Cádiz",
    "code": "es-ca",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ca.m3u"
@@ -6733,6 +6769,12 @@
    "name": "Cantabria",
    "code": "es-cb",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-cb.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Castilla y León",
+   "code": "es-cl",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-cl.m3u"
   },
   {
    "type": "subdivision",
@@ -6751,6 +6793,12 @@
    "name": "Córdoba",
    "code": "es-co",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-co.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Ciudad Real",
+   "code": "es-cr",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-cr.m3u"
   },
   {
    "type": "subdivision",
@@ -6832,6 +6880,12 @@
   },
   {
    "type": "subdivision",
+   "name": "La Rioja",
+   "code": "es-lo",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-lo.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Málaga",
    "code": "es-ma",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ma.m3u"
@@ -6847,6 +6901,12 @@
    "name": "Madrid",
    "code": "es-md",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-md.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Murcia",
+   "code": "es-mu",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-mu.m3u"
   },
   {
    "type": "subdivision",
