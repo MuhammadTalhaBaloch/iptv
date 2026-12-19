@@ -31,7 +31,7 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-19 00:31 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-19 00:34 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
@@ -61,15 +61,15 @@ _Auto-updated after each workflow run — regenerated 2026-12-19 00:31 UTC._
 
 ### 📶 Availability — `Publish channel availability`
 
-• **in_progress** · last run [#167](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/50418458539) at 2026-12-19 00:29 UTC
+✅ **success** · last run [#167](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/50418458539) at 2026-12-19 00:29 UTC
 
 | Metric | Value |
 |---|---|
-| Catalog probed | 11,553 |
-| ✅ Available (reachable) | 7,291 |
-| ❌ Dead | 871 |
-| ⚠️ Unreachable / couldn't reach | 3,391 |
-| Snapshot | 2026-12-18 00:39 UTC · us probe |
+| Catalog probed | 11,543 |
+| ✅ Available (reachable) | 7,324 |
+| ❌ Dead | 891 |
+| ⚠️ Unreachable / couldn't reach | 3,328 |
+| Snapshot | 2026-12-19 00:34 UTC · us probe |
 
 ### 🧪 Compare sources vs index — `(manual experiment)`
 
