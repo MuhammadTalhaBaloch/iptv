@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 508,
-  "country": 192,
-  "language": 210,
+  "city": 510,
+  "country": 195,
+  "language": 215,
   "region": 42,
-  "subdivision": 385
+  "subdivision": 390
  },
  "excluded": [
   "category:xxx"
@@ -1393,6 +1393,18 @@
    "name": "Kyyjärvi",
    "code": "fikyy",
    "url": "https://iptv-org.github.io/iptv/cities/fikyy.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Brighton",
+   "code": "gbbsh",
+   "url": "https://iptv-org.github.io/iptv/cities/gbbsh.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Sheffield",
+   "code": "gbshe",
+   "url": "https://iptv-org.github.io/iptv/cities/gbshe.m3u"
   },
   {
    "type": "city",
@@ -3340,6 +3352,12 @@
   },
   {
    "type": "country",
+   "name": "Aland",
+   "code": "ax",
+   "url": "https://iptv-org.github.io/iptv/countries/ax.m3u"
+  },
+  {
+   "type": "country",
    "name": "Azerbaijan",
    "code": "az",
    "url": "https://iptv-org.github.io/iptv/countries/az.m3u"
@@ -3610,6 +3628,12 @@
   },
   {
    "type": "country",
+   "name": "Faroe Islands",
+   "code": "fo",
+   "url": "https://iptv-org.github.io/iptv/countries/fo.m3u"
+  },
+  {
+   "type": "country",
    "name": "France",
    "code": "fr",
    "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
@@ -3637,6 +3661,12 @@
    "name": "Ghana",
    "code": "gh",
    "url": "https://iptv-org.github.io/iptv/countries/gh.m3u"
+  },
+  {
+   "type": "country",
+   "name": "Greenland",
+   "code": "gl",
+   "url": "https://iptv-org.github.io/iptv/countries/gl.m3u"
   },
   {
    "type": "country",
@@ -4546,6 +4576,12 @@
   },
   {
    "type": "language",
+   "name": "Baatonum",
+   "code": "bba",
+   "url": "https://iptv-org.github.io/iptv/languages/bba.m3u"
+  },
+  {
+   "type": "language",
    "name": "Konabéré",
    "code": "bbo",
    "url": "https://iptv-org.github.io/iptv/languages/bbo.m3u"
@@ -4780,6 +4816,12 @@
   },
   {
    "type": "language",
+   "name": "Gen",
+   "code": "gej",
+   "url": "https://iptv-org.github.io/iptv/languages/gej.m3u"
+  },
+  {
+   "type": "language",
    "name": "Gaelic",
    "code": "gla",
    "url": "https://iptv-org.github.io/iptv/languages/gla.m3u"
@@ -4819,6 +4861,12 @@
    "name": "Gujarati",
    "code": "guj",
    "url": "https://iptv-org.github.io/iptv/languages/guj.m3u"
+  },
+  {
+   "type": "language",
+   "name": "Gun",
+   "code": "guw",
+   "url": "https://iptv-org.github.io/iptv/languages/guw.m3u"
   },
   {
    "type": "language",
@@ -4921,6 +4969,12 @@
    "name": "Isekiri",
    "code": "its",
    "url": "https://iptv-org.github.io/iptv/languages/its.m3u"
+  },
+  {
+   "type": "language",
+   "name": "Jahanka",
+   "code": "jad",
+   "url": "https://iptv-org.github.io/iptv/languages/jad.m3u"
   },
   {
    "type": "language",
@@ -5461,6 +5515,12 @@
    "name": "Sundanese",
    "code": "sun",
    "url": "https://iptv-org.github.io/iptv/languages/sun.m3u"
+  },
+  {
+   "type": "language",
+   "name": "Susu",
+   "code": "sus",
+   "url": "https://iptv-org.github.io/iptv/languages/sus.m3u"
   },
   {
    "type": "language",
@@ -6991,6 +7051,36 @@
    "name": "Pohjanmaa",
    "code": "fi-12",
    "url": "https://iptv-org.github.io/iptv/subdivisions/fi-12.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "England",
+   "code": "gb-eng",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-eng.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "East Sussex",
+   "code": "gb-esx",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-esx.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Northern Ireland",
+   "code": "gb-nir",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-nir.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Scotland",
+   "code": "gb-sct",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-sct.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Sheffield",
+   "code": "gb-shf",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-shf.m3u"
   },
   {
    "type": "subdivision",
