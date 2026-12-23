@@ -4,7 +4,7 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 510,
+  "city": 508,
   "country": 195,
   "language": 215,
   "region": 42,
@@ -505,12 +505,6 @@
    "name": "Caxias",
    "code": "brcxs",
    "url": "https://iptv-org.github.io/iptv/cities/brcxs.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Florianópolis",
-   "code": "brfln",
-   "url": "https://iptv-org.github.io/iptv/cities/brfln.m3u"
   },
   {
    "type": "city",
@@ -3019,12 +3013,6 @@
    "name": "San Jose",
    "code": "ussjc",
    "url": "https://iptv-org.github.io/iptv/cities/ussjc.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sherman Oaks",
-   "code": "ussjj",
-   "url": "https://iptv-org.github.io/iptv/cities/ussjj.m3u"
   },
   {
    "type": "city",
