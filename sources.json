@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 508,
+  "city": 505,
   "country": 195,
   "language": 215,
   "region": 42,
-  "subdivision": 390
+  "subdivision": 387
  },
  "excluded": [
   "category:xxx"
@@ -1156,12 +1156,6 @@
   },
   {
    "type": "city",
-   "name": "Barbastro",
-   "code": "esbrb",
-   "url": "https://iptv-org.github.io/iptv/cities/esbrb.m3u"
-  },
-  {
-   "type": "city",
    "name": "Buenavista del Norte",
    "code": "esbvn",
    "url": "https://iptv-org.github.io/iptv/cities/esbvn.m3u"
@@ -1393,12 +1387,6 @@
    "name": "Brighton",
    "code": "gbbsh",
    "url": "https://iptv-org.github.io/iptv/cities/gbbsh.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sheffield",
-   "code": "gbshe",
-   "url": "https://iptv-org.github.io/iptv/cities/gbshe.m3u"
   },
   {
    "type": "city",
@@ -2977,12 +2965,6 @@
    "name": "San Bernardino",
    "code": "ussbt",
    "url": "https://iptv-org.github.io/iptv/cities/ussbt.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Stockton",
-   "code": "ussck",
-   "url": "https://iptv-org.github.io/iptv/cities/ussck.m3u"
   },
   {
    "type": "city",
@@ -6796,12 +6778,6 @@
   },
   {
    "type": "subdivision",
-   "name": "Aragón",
-   "code": "es-ar",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/es-ar.m3u"
-  },
-  {
-   "type": "subdivision",
    "name": "Asturias",
    "code": "es-as",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-as.m3u"
@@ -6919,12 +6895,6 @@
    "name": "Huelva",
    "code": "es-h",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-h.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Huesca",
-   "code": "es-hu",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/es-hu.m3u"
   },
   {
    "type": "subdivision",
@@ -7063,12 +7033,6 @@
    "name": "Scotland",
    "code": "gb-sct",
    "url": "https://iptv-org.github.io/iptv/subdivisions/gb-sct.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Sheffield",
-   "code": "gb-shf",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-shf.m3u"
   },
   {
    "type": "subdivision",
