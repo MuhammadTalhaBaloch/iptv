@@ -31,11 +31,11 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-24 01:33 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-24 02:07 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
-• **in_progress** · last run [#182](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51479723512) at 2026-12-24 01:09 UTC
+✅ **success** · last run [#182](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51479723512) at 2026-12-24 01:09 UTC
 
 | Metric | Value |
 |---|---|
