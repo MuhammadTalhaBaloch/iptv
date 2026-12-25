@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 505,
+  "city": 500,
   "country": 195,
   "language": 215,
   "region": 42,
-  "subdivision": 387
+  "subdivision": 384
  },
  "excluded": [
   "category:xxx"
@@ -478,33 +478,15 @@
   },
   {
    "type": "city",
-   "name": "Castanhal",
-   "code": "brcas",
-   "url": "https://iptv-org.github.io/iptv/cities/brcas.m3u"
-  },
-  {
-   "type": "city",
    "name": "Cuiabá",
    "code": "brcba",
    "url": "https://iptv-org.github.io/iptv/cities/brcba.m3u"
   },
   {
    "type": "city",
-   "name": "Cachoeiro de Itapemirim",
-   "code": "brcdi",
-   "url": "https://iptv-org.github.io/iptv/cities/brcdi.m3u"
-  },
-  {
-   "type": "city",
    "name": "Cabo Frio",
    "code": "brcfo",
    "url": "https://iptv-org.github.io/iptv/cities/brcfo.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Caxias",
-   "code": "brcxs",
-   "url": "https://iptv-org.github.io/iptv/cities/brcxs.m3u"
   },
   {
    "type": "city",
@@ -586,12 +568,6 @@
   },
   {
    "type": "city",
-   "name": "Rio de Janeiro",
-   "code": "brrio",
-   "url": "https://iptv-org.github.io/iptv/cities/brrio.m3u"
-  },
-  {
-   "type": "city",
    "name": "Rondonópolis",
    "code": "brroo",
    "url": "https://iptv-org.github.io/iptv/cities/brroo.m3u"
@@ -607,12 +583,6 @@
    "name": "São José",
    "code": "brsje",
    "url": "https://iptv-org.github.io/iptv/cities/brsje.m3u"
-  },
-  {
-   "type": "city",
-   "name": "São Mateus",
-   "code": "brsms",
-   "url": "https://iptv-org.github.io/iptv/cities/brsms.m3u"
   },
   {
    "type": "city",
@@ -6220,12 +6190,6 @@
   },
   {
    "type": "subdivision",
-   "name": "Maranhao",
-   "code": "br-ma",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/br-ma.m3u"
-  },
-  {
-   "type": "subdivision",
    "name": "Minas Gerais",
    "code": "br-mg",
    "url": "https://iptv-org.github.io/iptv/subdivisions/br-mg.m3u"
@@ -6235,12 +6199,6 @@
    "name": "Mato Grosso",
    "code": "br-mt",
    "url": "https://iptv-org.github.io/iptv/subdivisions/br-mt.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Para",
-   "code": "br-pa",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/br-pa.m3u"
   },
   {
    "type": "subdivision",
@@ -7795,12 +7753,6 @@
    "name": "Kaluzhskaya oblast'",
    "code": "ru-klu",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ru-klu.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Kostromskaya oblast'",
-   "code": "ru-kos",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/ru-kos.m3u"
   },
   {
    "type": "subdivision",
