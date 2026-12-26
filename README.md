@@ -31,11 +31,11 @@ staler data, never a broken app.
 <!-- DASHBOARD:START -->
 ## 📊 Workflow Dashboard
 
-_Auto-updated after each workflow run — regenerated 2026-12-25 01:56 UTC._
+_Auto-updated after each workflow run — regenerated 2026-12-26 01:11 UTC._
 
 ### 📺 EPG — `Generate EPG`
 
-✅ **success** · last run [#183](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51698689442) at 2026-12-25 01:03 UTC
+• **in_progress** · last run [#184](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51873743878) at 2026-12-26 00:53 UTC
 
 | Metric | Value |
 |---|---|
@@ -45,7 +45,7 @@ _Auto-updated after each workflow run — regenerated 2026-12-25 01:56 UTC._
 
 ### 🗂 Source registry — `Refresh browse registry`
 
-✅ **success** · last run [#174](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51700738327) at 2026-12-25 01:19 UTC
+✅ **success** · last run [#175](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51875651909) at 2026-12-26 01:10 UTC
 
 | Metric | Value |
 |---|---|
@@ -61,7 +61,7 @@ _Auto-updated after each workflow run — regenerated 2026-12-25 01:56 UTC._
 
 ### 📶 Availability — `Publish channel availability`
 
-✅ **success** · last run [#173](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51700787495) at 2026-12-25 01:19 UTC
+• **in_progress** · last run [#174](https://github.com/MuhammadTalhaBaloch/iptv/actions/runs/51875675099) at 2026-12-26 01:11 UTC
 
 | Metric | Value |
 |---|---|
