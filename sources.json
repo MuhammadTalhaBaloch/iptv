@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 500,
+  "city": 421,
   "country": 195,
   "language": 215,
   "region": 42,
-  "subdivision": 384
+  "subdivision": 395
  },
  "excluded": [
   "category:xxx"
@@ -418,12 +418,6 @@
   },
   {
    "type": "city",
-   "name": "Sydney",
-   "code": "ausyd",
-   "url": "https://iptv-org.github.io/iptv/cities/ausyd.m3u"
-  },
-  {
-   "type": "city",
    "name": "El Alto",
    "code": "boalt",
    "url": "https://iptv-org.github.io/iptv/cities/boalt.m3u"
@@ -778,78 +772,6 @@
   },
   {
    "type": "city",
-   "name": "Bogotá",
-   "code": "cobog",
-   "url": "https://iptv-org.github.io/iptv/cities/cobog.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Cali",
-   "code": "coclo",
-   "url": "https://iptv-org.github.io/iptv/cities/coclo.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Ibagué",
-   "code": "coibe",
-   "url": "https://iptv-org.github.io/iptv/cities/coibe.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Medellín",
-   "code": "comde",
-   "url": "https://iptv-org.github.io/iptv/cities/comde.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Manizales",
-   "code": "comzl",
-   "url": "https://iptv-org.github.io/iptv/cities/comzl.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Neiva",
-   "code": "conva",
-   "url": "https://iptv-org.github.io/iptv/cities/conva.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Pereira",
-   "code": "copei",
-   "url": "https://iptv-org.github.io/iptv/cities/copei.m3u"
-  },
-  {
-   "type": "city",
-   "name": "San Andrés",
-   "code": "cosac",
-   "url": "https://iptv-org.github.io/iptv/cities/cosac.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sincelejo",
-   "code": "cosij",
-   "url": "https://iptv-org.github.io/iptv/cities/cosij.m3u"
-  },
-  {
-   "type": "city",
-   "name": "San Jacinto",
-   "code": "cosjc",
-   "url": "https://iptv-org.github.io/iptv/cities/cosjc.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Tuluá",
-   "code": "coulq",
-   "url": "https://iptv-org.github.io/iptv/cities/coulq.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Valledupar",
-   "code": "covup",
-   "url": "https://iptv-org.github.io/iptv/cities/covup.m3u"
-  },
-  {
-   "type": "city",
    "name": "San Marcos de Tarrazú",
    "code": "crmtz",
    "url": "https://iptv-org.github.io/iptv/cities/crmtz.m3u"
@@ -958,405 +880,9 @@
   },
   {
    "type": "city",
-   "name": "Ambato",
-   "code": "ecatf",
-   "url": "https://iptv-org.github.io/iptv/cities/ecatf.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Cuenca",
-   "code": "eccue",
-   "url": "https://iptv-org.github.io/iptv/cities/eccue.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Durán",
-   "code": "ecdun",
-   "url": "https://iptv-org.github.io/iptv/cities/ecdun.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Chone",
-   "code": "eceqc",
-   "url": "https://iptv-org.github.io/iptv/cities/eceqc.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Esmeraldas",
-   "code": "ecesm",
-   "url": "https://iptv-org.github.io/iptv/cities/ecesm.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Guayaquil",
-   "code": "ecgye",
-   "url": "https://iptv-org.github.io/iptv/cities/ecgye.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Ibarra",
-   "code": "eciba",
-   "url": "https://iptv-org.github.io/iptv/cities/eciba.m3u"
-  },
-  {
-   "type": "city",
-   "name": "La Maná",
-   "code": "eclam",
-   "url": "https://iptv-org.github.io/iptv/cities/eclam.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Latacunga",
-   "code": "eclat",
-   "url": "https://iptv-org.github.io/iptv/cities/eclat.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Loja",
-   "code": "ecloh",
-   "url": "https://iptv-org.github.io/iptv/cities/ecloh.m3u"
-  },
-  {
-   "type": "city",
-   "name": "La Troncal",
-   "code": "ecltr",
-   "url": "https://iptv-org.github.io/iptv/cities/ecltr.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Machala",
-   "code": "ecmch",
-   "url": "https://iptv-org.github.io/iptv/cities/ecmch.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Portoviejo",
-   "code": "ecpvo",
-   "url": "https://iptv-org.github.io/iptv/cities/ecpvo.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Riobamba",
-   "code": "ecrba",
-   "url": "https://iptv-org.github.io/iptv/cities/ecrba.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sangolquí",
-   "code": "ecsai",
-   "url": "https://iptv-org.github.io/iptv/cities/ecsai.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Santo Domingo",
-   "code": "ecsdo",
-   "url": "https://iptv-org.github.io/iptv/cities/ecsdo.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Tulcán",
-   "code": "ectua",
-   "url": "https://iptv-org.github.io/iptv/cities/ectua.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Quito",
-   "code": "ecuio",
-   "url": "https://iptv-org.github.io/iptv/cities/ecuio.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Aranda de Duero",
-   "code": "esadd",
-   "url": "https://iptv-org.github.io/iptv/cities/esadd.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Málaga",
-   "code": "esagp",
-   "url": "https://iptv-org.github.io/iptv/cities/esagp.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Alhaurín de la Torre",
-   "code": "esahi",
-   "url": "https://iptv-org.github.io/iptv/cities/esahi.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Andújar",
-   "code": "esajr",
-   "url": "https://iptv-org.github.io/iptv/cities/esajr.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Algeciras",
-   "code": "esalg",
-   "url": "https://iptv-org.github.io/iptv/cities/esalg.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Arafo",
-   "code": "esarf",
-   "url": "https://iptv-org.github.io/iptv/cities/esarf.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Alzira",
-   "code": "esazj",
-   "url": "https://iptv-org.github.io/iptv/cities/esazj.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Bailén",
-   "code": "esbai",
-   "url": "https://iptv-org.github.io/iptv/cities/esbai.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Bilbao",
-   "code": "esbio",
-   "url": "https://iptv-org.github.io/iptv/cities/esbio.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Bocairente",
-   "code": "esboi",
-   "url": "https://iptv-org.github.io/iptv/cities/esboi.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Buenavista del Norte",
-   "code": "esbvn",
-   "url": "https://iptv-org.github.io/iptv/cities/esbvn.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Cardedeu",
-   "code": "escdd",
-   "url": "https://iptv-org.github.io/iptv/cities/escdd.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Candelaria",
-   "code": "escei",
-   "url": "https://iptv-org.github.io/iptv/cities/escei.m3u"
-  },
-  {
-   "type": "city",
-   "name": "La Matanza de Acentejo",
-   "code": "esdmj",
-   "url": "https://iptv-org.github.io/iptv/cities/esdmj.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Elche",
-   "code": "esece",
-   "url": "https://iptv-org.github.io/iptv/cities/esece.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Fuengirola",
-   "code": "esfgl",
-   "url": "https://iptv-org.github.io/iptv/cities/esfgl.m3u"
-  },
-  {
-   "type": "city",
-   "name": "La Guancha",
-   "code": "esgch",
-   "url": "https://iptv-org.github.io/iptv/cities/esgch.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Garachico",
-   "code": "esgrc",
-   "url": "https://iptv-org.github.io/iptv/cities/esgrc.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Granada",
-   "code": "esgrx",
-   "url": "https://iptv-org.github.io/iptv/cities/esgrx.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Huelva",
-   "code": "eshuv",
-   "url": "https://iptv-org.github.io/iptv/cities/eshuv.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Icod de los Vinos",
-   "code": "esidl",
-   "url": "https://iptv-org.github.io/iptv/cities/esidl.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Jaén",
-   "code": "esjae",
-   "url": "https://iptv-org.github.io/iptv/cities/esjae.m3u"
-  },
-  {
-   "type": "city",
-   "name": "La Victoria de Acentejo",
-   "code": "esl99",
-   "url": "https://iptv-org.github.io/iptv/cities/esl99.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Lleida",
-   "code": "eslle",
-   "url": "https://iptv-org.github.io/iptv/cities/eslle.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Las Palmas",
-   "code": "eslpg",
-   "url": "https://iptv-org.github.io/iptv/cities/eslpg.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Los Silos",
-   "code": "eslsi",
-   "url": "https://iptv-org.github.io/iptv/cities/eslsi.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Marbella",
-   "code": "esmqe",
-   "url": "https://iptv-org.github.io/iptv/cities/esmqe.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Manilva",
-   "code": "esmqf",
-   "url": "https://iptv-org.github.io/iptv/cities/esmqf.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Mataró",
-   "code": "esmto",
-   "url": "https://iptv-org.github.io/iptv/cities/esmto.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Córdoba",
-   "code": "esodb",
-   "url": "https://iptv-org.github.io/iptv/cities/esodb.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Palafrugell",
-   "code": "espfl",
-   "url": "https://iptv-org.github.io/iptv/cities/espfl.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Reus",
-   "code": "esrus",
-   "url": "https://iptv-org.github.io/iptv/cities/esrus.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Puerto de la Cruz",
-   "code": "esruz",
-   "url": "https://iptv-org.github.io/iptv/cities/esruz.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sanlúcar de Barrameda",
-   "code": "essba",
-   "url": "https://iptv-org.github.io/iptv/cities/essba.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sabadell",
-   "code": "essbp",
-   "url": "https://iptv-org.github.io/iptv/cities/essbp.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Tegueste",
-   "code": "essc4",
-   "url": "https://iptv-org.github.io/iptv/cities/essc4.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Santa Cruz de Tenerife",
-   "code": "essct",
-   "url": "https://iptv-org.github.io/iptv/cities/essct.m3u"
-  },
-  {
-   "type": "city",
-   "name": "San Cristóbal de La Laguna",
-   "code": "esscx",
-   "url": "https://iptv-org.github.io/iptv/cities/esscx.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Santa Úrsula",
-   "code": "essur",
-   "url": "https://iptv-org.github.io/iptv/cities/essur.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Tolosa",
-   "code": "estoa",
-   "url": "https://iptv-org.github.io/iptv/cities/estoa.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Úbeda",
-   "code": "esubd",
-   "url": "https://iptv-org.github.io/iptv/cities/esubd.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Vic",
-   "code": "esvic",
-   "url": "https://iptv-org.github.io/iptv/cities/esvic.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Yecla",
-   "code": "esyec",
-   "url": "https://iptv-org.github.io/iptv/cities/esyec.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Güimar",
-   "code": "eszfp",
-   "url": "https://iptv-org.github.io/iptv/cities/eszfp.m3u"
-  },
-  {
-   "type": "city",
-   "name": "La Orotava",
-   "code": "eszhl",
-   "url": "https://iptv-org.github.io/iptv/cities/eszhl.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Ordizia",
-   "code": "esziu",
-   "url": "https://iptv-org.github.io/iptv/cities/esziu.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Tacoronte",
-   "code": "eszmg",
-   "url": "https://iptv-org.github.io/iptv/cities/eszmg.m3u"
-  },
-  {
-   "type": "city",
    "name": "Kyyjärvi",
    "code": "fikyy",
    "url": "https://iptv-org.github.io/iptv/cities/fikyy.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Brighton",
-   "code": "gbbsh",
-   "url": "https://iptv-org.github.io/iptv/cities/gbbsh.m3u"
   },
   {
    "type": "city",
@@ -6748,6 +6274,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Badajoz",
+   "code": "es-ba",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-ba.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Bizkaia",
    "code": "es-bi",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-bi.m3u"
@@ -6760,6 +6292,12 @@
   },
   {
    "type": "subdivision",
+   "name": "A Coruña",
+   "code": "es-c",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-c.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Cádiz",
    "code": "es-ca",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ca.m3u"
@@ -6769,6 +6307,12 @@
    "name": "Cantabria",
    "code": "es-cb",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-cb.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Cáceres",
+   "code": "es-cc",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-cc.m3u"
   },
   {
    "type": "subdivision",
@@ -6880,6 +6424,18 @@
   },
   {
    "type": "subdivision",
+   "name": "Lugo",
+   "code": "es-lu",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-lu.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Madrid",
+   "code": "es-m",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-m.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Málaga",
    "code": "es-ma",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ma.m3u"
@@ -6905,14 +6461,38 @@
   {
    "type": "subdivision",
    "name": "Navarra",
+   "code": "es-na",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-na.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Navarra",
    "code": "es-nc",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-nc.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Asturias",
+   "code": "es-o",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-o.m3u"
   },
   {
    "type": "subdivision",
    "name": "Ourense",
    "code": "es-or",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-or.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Illes Balears",
+   "code": "es-pm",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-pm.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Pontevedra",
+   "code": "es-po",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-po.m3u"
   },
   {
    "type": "subdivision",
@@ -6925,6 +6505,18 @@
    "name": "La Rioja",
    "code": "es-ri",
    "url": "https://iptv-org.github.io/iptv/subdivisions/es-ri.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Cantabria",
+   "code": "es-s",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-s.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Sevilla",
+   "code": "es-se",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-se.m3u"
   },
   {
    "type": "subdivision",
@@ -6958,6 +6550,12 @@
   },
   {
    "type": "subdivision",
+   "name": "Álava",
+   "code": "es-vi",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/es-vi.m3u"
+  },
+  {
+   "type": "subdivision",
    "name": "Keski-Suomi",
    "code": "fi-08",
    "url": "https://iptv-org.github.io/iptv/subdivisions/fi-08.m3u"
@@ -6973,12 +6571,6 @@
    "name": "England",
    "code": "gb-eng",
    "url": "https://iptv-org.github.io/iptv/subdivisions/gb-eng.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "East Sussex",
-   "code": "gb-esx",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/gb-esx.m3u"
   },
   {
    "type": "subdivision",
