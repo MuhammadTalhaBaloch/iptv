@@ -4,11 +4,11 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 421,
-  "country": 195,
-  "language": 215,
+  "city": 420,
+  "country": 191,
+  "language": 213,
   "region": 42,
-  "subdivision": 395
+  "subdivision": 394
  },
  "excluded": [
   "category:xxx"
@@ -1333,12 +1333,6 @@
    "name": "Yurimaguas",
    "code": "peyms",
    "url": "https://iptv-org.github.io/iptv/cities/peyms.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Islamabad",
-   "code": "pkisb",
-   "url": "https://iptv-org.github.io/iptv/cities/pkisb.m3u"
   },
   {
    "type": "city",
@@ -2818,12 +2812,6 @@
   },
   {
    "type": "country",
-   "name": "Aland",
-   "code": "ax",
-   "url": "https://iptv-org.github.io/iptv/countries/ax.m3u"
-  },
-  {
-   "type": "country",
    "name": "Azerbaijan",
    "code": "az",
    "url": "https://iptv-org.github.io/iptv/countries/az.m3u"
@@ -3094,12 +3082,6 @@
   },
   {
    "type": "country",
-   "name": "Faroe Islands",
-   "code": "fo",
-   "url": "https://iptv-org.github.io/iptv/countries/fo.m3u"
-  },
-  {
-   "type": "country",
    "name": "France",
    "code": "fr",
    "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
@@ -3127,12 +3109,6 @@
    "name": "Ghana",
    "code": "gh",
    "url": "https://iptv-org.github.io/iptv/countries/gh.m3u"
-  },
-  {
-   "type": "country",
-   "name": "Greenland",
-   "code": "gl",
-   "url": "https://iptv-org.github.io/iptv/countries/gl.m3u"
   },
   {
    "type": "country",
@@ -3733,12 +3709,6 @@
    "name": "Suriname",
    "code": "sr",
    "url": "https://iptv-org.github.io/iptv/countries/sr.m3u"
-  },
-  {
-   "type": "country",
-   "name": "South Sudan",
-   "code": "ss",
-   "url": "https://iptv-org.github.io/iptv/countries/ss.m3u"
   },
   {
    "type": "country",
@@ -4552,12 +4522,6 @@
   },
   {
    "type": "language",
-   "name": "Lahnda",
-   "code": "lah",
-   "url": "https://iptv-org.github.io/iptv/languages/lah.m3u"
-  },
-  {
-   "type": "language",
    "name": "Lango (Uganda)",
    "code": "laj",
    "url": "https://iptv-org.github.io/iptv/languages/laj.m3u"
@@ -4789,12 +4753,6 @@
    "name": "Papiamento",
    "code": "pap",
    "url": "https://iptv-org.github.io/iptv/languages/pap.m3u"
-  },
-  {
-   "type": "language",
-   "name": "Sudanese Creole Arabic",
-   "code": "pga",
-   "url": "https://iptv-org.github.io/iptv/languages/pga.m3u"
   },
   {
    "type": "language",
@@ -7183,12 +7141,6 @@
    "name": "Ucayali",
    "code": "pe-uca",
    "url": "https://iptv-org.github.io/iptv/subdivisions/pe-uca.m3u"
-  },
-  {
-   "type": "subdivision",
-   "name": "Islamabad",
-   "code": "pk-is",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/pk-is.m3u"
   },
   {
    "type": "subdivision",
