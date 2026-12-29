@@ -5,7 +5,7 @@
   "index": 4,
   "category": 31,
   "city": 420,
-  "country": 191,
+  "country": 192,
   "language": 213,
   "region": 42,
   "subdivision": 394
@@ -3007,6 +3007,12 @@
    "name": "Germany",
    "code": "de",
    "url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+  },
+  {
+   "type": "country",
+   "name": "Djibouti",
+   "code": "dj",
+   "url": "https://iptv-org.github.io/iptv/countries/dj.m3u"
   },
   {
    "type": "country",
