@@ -4,7 +4,7 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 420,
+  "city": 421,
   "country": 192,
   "language": 213,
   "region": 42,
@@ -1333,6 +1333,12 @@
    "name": "Yurimaguas",
    "code": "peyms",
    "url": "https://iptv-org.github.io/iptv/cities/peyms.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Islamabad",
+   "code": "pkisb",
+   "url": "https://iptv-org.github.io/iptv/cities/pkisb.m3u"
   },
   {
    "type": "city",
@@ -6136,12 +6142,6 @@
   },
   {
    "type": "subdivision",
-   "name": "Esmeraldas",
-   "code": "ec-e",
-   "url": "https://iptv-org.github.io/iptv/subdivisions/ec-e.m3u"
-  },
-  {
-   "type": "subdivision",
    "name": "Canar",
    "code": "ec-f",
    "url": "https://iptv-org.github.io/iptv/subdivisions/ec-f.m3u"
@@ -7147,6 +7147,12 @@
    "name": "Ucayali",
    "code": "pe-uca",
    "url": "https://iptv-org.github.io/iptv/subdivisions/pe-uca.m3u"
+  },
+  {
+   "type": "subdivision",
+   "name": "Islamabad",
+   "code": "pk-is",
+   "url": "https://iptv-org.github.io/iptv/subdivisions/pk-is.m3u"
   },
   {
    "type": "subdivision",
