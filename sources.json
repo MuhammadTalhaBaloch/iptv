@@ -4,7 +4,7 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 421,
+  "city": 422,
   "country": 192,
   "language": 213,
   "region": 42,
@@ -1927,6 +1927,12 @@
    "name": "Huntington Beach",
    "code": "ushtd",
    "url": "https://iptv-org.github.io/iptv/cities/ushtd.m3u"
+  },
+  {
+   "type": "city",
+   "name": "Hutchinson",
+   "code": "ushtk",
+   "url": "https://iptv-org.github.io/iptv/cities/ushtk.m3u"
   },
   {
    "type": "city",
