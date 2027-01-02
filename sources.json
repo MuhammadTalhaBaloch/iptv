@@ -4,9 +4,9 @@
  "counts": {
   "index": 4,
   "category": 31,
-  "city": 422,
+  "city": 417,
   "country": 192,
-  "language": 213,
+  "language": 210,
   "region": 42,
   "subdivision": 394
  },
@@ -478,21 +478,9 @@
   },
   {
    "type": "city",
-   "name": "Cabo Frio",
-   "code": "brcfo",
-   "url": "https://iptv-org.github.io/iptv/cities/brcfo.m3u"
-  },
-  {
-   "type": "city",
    "name": "Fortaleza",
    "code": "brfor",
    "url": "https://iptv-org.github.io/iptv/cities/brfor.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Guarulhos",
-   "code": "brgus",
-   "url": "https://iptv-org.github.io/iptv/cities/brgus.m3u"
   },
   {
    "type": "city",
@@ -562,18 +550,6 @@
   },
   {
    "type": "city",
-   "name": "Rondonópolis",
-   "code": "brroo",
-   "url": "https://iptv-org.github.io/iptv/cities/brroo.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Sao Paulo",
-   "code": "brsao",
-   "url": "https://iptv-org.github.io/iptv/cities/brsao.m3u"
-  },
-  {
-   "type": "city",
    "name": "São José",
    "code": "brsje",
    "url": "https://iptv-org.github.io/iptv/cities/brsje.m3u"
@@ -589,12 +565,6 @@
    "name": "Sertãozinho",
    "code": "brszo",
    "url": "https://iptv-org.github.io/iptv/cities/brszo.m3u"
-  },
-  {
-   "type": "city",
-   "name": "Uberlândia",
-   "code": "brudi",
-   "url": "https://iptv-org.github.io/iptv/cities/brudi.m3u"
   },
   {
    "type": "city",
@@ -4114,12 +4084,6 @@
   },
   {
    "type": "language",
-   "name": "Central Kurdish",
-   "code": "ckb",
-   "url": "https://iptv-org.github.io/iptv/languages/ckb.m3u"
-  },
-  {
-   "type": "language",
    "name": "Mandarin Chinese",
    "code": "cmn",
    "url": "https://iptv-org.github.io/iptv/languages/cmn.m3u"
@@ -5029,18 +4993,6 @@
    "name": "Thai",
    "code": "tha",
    "url": "https://iptv-org.github.io/iptv/languages/tha.m3u"
-  },
-  {
-   "type": "language",
-   "name": "Tigre",
-   "code": "tig",
-   "url": "https://iptv-org.github.io/iptv/languages/tig.m3u"
-  },
-  {
-   "type": "language",
-   "name": "Tigrinya",
-   "code": "tir",
-   "url": "https://iptv-org.github.io/iptv/languages/tir.m3u"
   },
   {
    "type": "language",
